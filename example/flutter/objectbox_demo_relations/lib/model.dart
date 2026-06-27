@@ -25,7 +25,7 @@ class Task {
   DateTime? dateFinished;
 
   Task(this.text, {this.id = 0, DateTime? dateCreated})
-      : dateCreated = dateCreated ?? DateTime.now();
+    : dateCreated = dateCreated ?? DateTime.now();
 
   String get dateCreatedFormat =>
       DateFormat('dd.MM.yy HH:mm:ss').format(dateCreated);
@@ -50,8 +50,8 @@ class Task {
     }
   }
 
-  /// If the task is new returns 'Created on <date>',
-  /// if it is finished 'Finished on <date>'. The date is formatted
+  /// If the task is new returns `Created on <date>`,
+  /// if it is finished `Finished on <date>`. The date is formatted
   /// for the current locale.
   String getStateText() {
     String text;
