@@ -1,7 +1,8 @@
 import 'dart:typed_data';
 
-import 'package:flat_buffers/flat_buffers.dart';
 import 'package:flat_buffers/flex_buffers.dart' as flex;
+
+import 'flat_buffers.dart';
 
 /// Serializes any FlexBuffer-compatible value to bytes.
 ///
